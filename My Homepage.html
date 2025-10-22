@@ -1,0 +1,168 @@
+<!DOCTYPE My Homepage>
+<html lang="Homepage">
+<head>
+  <style>
+    /* General Body */
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2 url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #333;
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: #6c63ff; /* Purple card color */
+    color: #fff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 350px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Profile Image */
+.profile-card .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    margin-bottom: 15px;
+}
+
+/* Name & Title */
+.profile-card h2 {
+    margin: 10px 0 5px;
+    font-size: 1.8em;
+}
+
+.profile-card p {
+    margin: 0 0 20px;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* Skills Section */
+.profile-card .skills {
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.profile-card .skills h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.profile-card .skills ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.profile-card .skills li {
+    margin: 5px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+/* Emoji or icon in skills */
+.profile-card .skills li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+}
+
+/* About Section */
+.profile-card .about {
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: left;
+}
+
+.profile-card .about h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Navigation Links */
+.profile-card nav {
+    margin-top: 20px;
+}
+
+.profile-card nav a {
+    text-decoration: none;
+    color: #fff;
+    background-color: rgba(0,0,0,0.2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 0 5px;
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.profile-card nav a:hover {
+    background-color: rgba(255,255,255,0.3);
+}
+
+  </style>
+  <title>My Home Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home">
+
+  <header>
+    <h1>Welcome to <br>My Homepage</h1>
+  </header>
+
+  <section class="profile-card">
+    <img src="JAMES.jpg" alt="My Picture" class="profile-img">
+    <h2>James Rubio</h2>
+    <p>Freshman | Computer Science | Creative Thinker</p>
+
+    <div class="skills">
+      <h3>My Skills</h3>
+      <ul>
+        <li>💻 Creative</li>
+        <li>🧠 Critical Thinking</li>
+        <li>🎮 Gamer</li>
+        <li>🧩 Problem Solving</li>
+      </ul>
+    </div>
+
+    <div class="about">
+      <h3>About Me</h3>
+      <p>Hello! I am passionate about creating beautiful and functional websites. I enjoy learning new technologies and improving my design skills.</p>
+    </div>
+
+    <nav>
+      <a href="My Homepage.html">Home</a>
+      <a href="Profile Page.html">Profile</a>
+      <a href="HTML Activities.html">HTML Activities</a>
+      <a href="Contact Page.html">Contact Us</a>
+    </nav>
+  </section>
+
+</body>
+</html>
